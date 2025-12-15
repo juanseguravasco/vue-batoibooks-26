@@ -1,6 +1,7 @@
 # batoibooks
 
-This template should help get you started developing with Vue 3 in Vite.
+## Ramas
+En las diferentes ramas del repositorio si irá subiendo mi solución de esta práctica.
 
 ## Recommended IDE Setup
 
